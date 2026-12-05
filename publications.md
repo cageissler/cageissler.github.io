@@ -8,8 +8,8 @@
 
 I defended my dissertation, *Temporal articulatory stability, phonological variation, and lexical contrast preservation in diaspora Tibetan*, on January 25, 2021.
 
-- [dissertation defense slides](https://cageissler.github.io/files/Geissler_defense_sildes.pdf)
-- [dissertation download](https://cageissler.github.io/files/Geissler_dissertation_April2021.pdf)
+- [dissertation defense slides](https://drive.google.com/file/d/13mNDNWGaCxvXhyW-ReHdzoOwCnwGyfAJ/view?usp=sharing)
+- [dissertation download](https://drive.google.com/file/d/1bH88Qfcxz3WS1hqe-6-RyIO6wc7cBPjN/view?usp=sharing)
 
 
 ## Articulatory Timing
