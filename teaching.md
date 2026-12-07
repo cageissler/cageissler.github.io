@@ -12,7 +12,7 @@ When developing and refining courses, I try to think carefully about aligning th
 Here are some of my favorite resources:
 - [Grading for Growth](https://gradingforgrowth.com/) blog by David Clark and Robert Talbert and their book by the same name. They also link to some other great blogs.
 - [The Grading Conference](https://www.centerforgradingreform.org/grading-conference/)--so much to explore!
-    - also [The Grading Podcast](https://thegradingpod.com/) with Sharona Krinsky and Robert Bosley
+  - also [The Grading Podcast](https://thegradingpod.com/) with Sharona Krinsky and Robert Bosley
 
 ## Teaching tools
 
@@ -33,12 +33,12 @@ Undergraduate students can be brought into teaching through a variety of structu
 What is actually involved in an undergraduate degree in linguistics? My former student Caroline Serenyi and I looked at the requirements for the linguistics major at all US institutions where one is offered. See the materials from our [presentation on curricula](https://drive.google.com/drive/folders/1PLRDHlJDcfo4xLA8jyIbUdn3G1ZhgowR?usp=drive_link) at GURT 2026. We're continuing this work in collaboration with [Katherine Martin](https://academics.siu.edu/humanities-social-sciences/linguistics/faculty/martin-katherine.php). Some important notes:
 
 - only 127 institutions offer a linguistics major
-    - but linguistics appears in many more contexts than this!
+  - but linguistics appears in many more contexts than this!
 - 67% of linguistics majors are offered at R1 institutions despite these making up 6% of four-year colleges and universities
 - around 90% of majors require each of:
-    - 1-2 semesters of of introductory linguistics courses
-    - 1-2 semesters of phonology and/or phonetics
-    - 1-2 semesters of syntax and/or semantics
+  - 1-2 semesters of of introductory linguistics courses
+  - 1-2 semesters of phonology and/or phonetics
+  - 1-2 semesters of syntax and/or semantics
 - 31% require one semester of sociolinguistics
 - other requirements are much less common
 
@@ -50,7 +50,7 @@ Here's an incomplete list of my favorite books about teaching:
 - [*Specifications Grading 2.0*](https://www.routledge.com/Specifications-Grading-20-Restoring-Rigor-Motivating-Students-Saving-Faculty-Time-and-Developing-Career-Competencies/Nilson-Packowski/p/book/9781032895550), Linda Nilson & Joseph Packowski, 2nd ed. 2026. Massively updated.
 - [*Ungrading*](https://wvupress.com/9781949199826/ungrading/), Susan Blum (Ed.), 2020. Part of [an excellent series](https://wvupress.com/series/teaching_learning_higher_education/).
 - [*Small Teaching*](https://www.wiley.com/en-us/shop/general-introductory-education/small-teaching-everyday-lessons-from-the-science-of-learning-2nd-edition-p-9781119755548), James Lang. 2nd ed. 2021.   
-- [*Teaching What You Don't Know*](https://www.hup.harvard.edu/books/9780674066175) Therese Huston, 2012. 
+- [*Teaching What You Don't Know*](https://www.hup.harvard.edu/books/9780674066175), Therese Huston, 2012. 
 
 Podcasts: [Teaching in Higher Ed](https://teachinginhighered.com/), [Tea for Teaching](https://teaforteaching.com/), [Cult of Pedagogy](https://www.cultofpedagogy.com/pod/), [The Grading Podcast](https://thegradingpod.com/) 
 
@@ -64,10 +64,10 @@ Feel free to reach out about any of these courses! Having developed a bunch of c
 ### At Boston College (BC), Carleton College, and Yale University
 
 - \*Introduction to Linguistics / General Linguistics.
-    - Carleton W2024\*, S2024; BC F2024, F2025, S2026
-    - Yale M2019
+  - Carleton W2024\*, S2024; BC F2024, F2025, S2026
+  - Yale M2019
 - Phonetics and Phonology.
-    - Carleton F2023\*, BC S2025, S2026
+  - Carleton F2023\*, BC S2025, S2026
 - Historical Linguistics. BC S2025\*
 - Writing Systems of the World. BC F2024\*, S2026
 - Language in the United States. Carleton S2024\*

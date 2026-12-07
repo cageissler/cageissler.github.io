@@ -7,11 +7,11 @@
 - [BC Talks AI 2026](https://drive.google.com/drive/folders/1rEfuSz0EDycHU3L8ngM_mRoOG0mDOpsb?usp=sharing), 13 May 2026
 - [Yale Documentation/Historical group](https://docs.google.com/document/d/1r0r4bx6FvjJSlRs4Q3zKAICPRlCh1ldyFi_SwbCNBCQ/edit?usp=sharing), 07 March 2025
 - [The Grading Conference 2024 talk](https://docs.google.com/presentation/d/1W9fVnfu-GXSEoQhkb3mKhCgspGmO3tzeQ_ajQQ3vrrc/edit?usp=sharing) for "Student-directed learning through assignment choice in two linguistics courses" (with Morgan Rood)
-- [UCR talk](files/UCR_talk_Geissler_15Apr2024.pdf) and [handout](files/UCR_lesson_handout_15Apr2024.pdf), 15 April 2024
-- [Swarthmore Linguistics alumni talk](files/Swarthmore_talk_Geissler_10Apr2024.pdf), 10 April 2024
-- [UMN Linguistics Colloquium](files/Colloquium_26Jan2024.pdf), 26 January 2024
-- Carleton Teaching Showcase [Handout](https://docs.google.com/document/d/1S7g2yIptq9Oi0CgyxQzWV4XYAgFNC21fwMtRvO9K1IM/edit?usp=sharing) and [Annotations](https://cageissler.github.io/files/How_to_read/Hashimoto_2019_exemplars_annotated.pdf), 29 November 2023
-- [Carleton Linguistics Colloquium](files/Colloquium_21Sept2023.pdf), 21 September 2023.
+- [UCR talk](https://drive.google.com/file/d/1CYELKirBaf0BD6hCF97eb6cnC00lzohB/view?usp=sharing) and [handout](https://drive.google.com/file/d/11ZHJT65okX4YHVmFRPCnsp_7FXJKXh8y/view?usp=sharing), 15 April 2024
+- [Swarthmore Linguistics alumni talk](https://drive.google.com/file/d/1qY3KdSmhlJIvpA9o2V1qia5Zj2Klsawg/view?usp=sharing), 10 April 2024
+- [UMN Linguistics Colloquium](https://drive.google.com/file/d/19OSTjwdxKYwqmybcFtnHSqBwYsEToScQ/view?usp=sharing), 26 January 2024
+- Carleton Teaching Showcase [Handout](https://docs.google.com/document/d/1S7g2yIptq9Oi0CgyxQzWV4XYAgFNC21fwMtRvO9K1IM/edit?usp=sharing) and [Annotations](https://drive.google.com/file/d/19cby-tgsCx1rDDIytNG0OnFuPKXVxTny/view?usp=sharing), 29 November 2023
+- [Carleton Linguistics Colloquium](https://drive.google.com/file/d/1ldg2J59Cbr8UTZYUgGsO2k4ji7d9hTDC/view?usp=sharing), 21 September 2023.
 
 
 ### Wikipedia editing
@@ -25,9 +25,9 @@
 
 More specifically, how to read the "lab report" style of scientific writing that is popular in linguistics.
 
-- [My quickstart guide](https://cageissler.github.io/files/How_to_read/How_to_read.pdf) to how to read a linguistics article (especially in phonetics)
-- [Annotated short article](https://cageissler.github.io/files/How_to_read/Hashimoto_2019_exemplars_annotated.pdf) illustrating the above procedure
-- [Sample one-page handout](https://cageissler.github.io/files/How_to_read/Handout_Hashimoto_2019.pdf) of the same article (Just one example! There are many ways to make a handout)
+- [My quickstart guide](https://drive.google.com/file/d/19cby-tgsCx1rDDIytNG0OnFuPKXVxTny/view?usp=drive_link) to how to read a linguistics article (especially in phonetics)
+- [Annotated short article](https://drive.google.com/file/d/19cby-tgsCx1rDDIytNG0OnFuPKXVxTny/view?usp=drive_link) illustrating the above procedure
+- [Sample one-page handout](https://drive.google.com/file/d/19cby-tgsCx1rDDIytNG0OnFuPKXVxTny/view?usp=drive_link) of the same article (Just one example! There are many ways to make a handout)
 
 This lesson was inspired by [this blog post about reading books](https://blogs.swarthmore.edu/burke/permanent-features-advice-on-academia/how-to-read-in-college/) by Tim Burke, a professor of history at Swarthmore College. I recommend that for advice on reading books in social sciences and humanities.
 
@@ -39,14 +39,7 @@ Funded by an E-Learning Foerderfonds grant from HHU, Lara Rueter and Julika Webe
 
 ### Teaching with AI
 
-From "[Teaching with AI](https://cageissler.github.io/files/AI_teaching/AI_writing_slides.pdf)" workshop presented in Anglistik III at HHU, 15 March 2023
-- [Text1](https://cageissler.github.io/files/AI_teaching/AI_Text1.pdf)
-- [Text2](https://cageissler.github.io/files/AI_teaching/AI_Text2.pdf)
-- [Text3](https://cageissler.github.io/files/AI_teaching/AI_Text3.pdf)
-- [Text4](https://cageissler.github.io/files/AI_teaching/AI_Text4.pdf)
-- [Text5](https://cageissler.github.io/files/AI_teaching/AI_Text5.pdf)
-- [An actual AI-generated term paper](https://cageissler.github.io/files/AI_teaching/AI_generated_term_paper.pdf) submitted by a student
-
+Sample texts and an actual AI-generated term paper from a "[Teaching with AI](https://drive.google.com/drive/folders/1OZesf50xTfp-TkzsMtdDyQ3A8xhB6l27?usp=sharing)" workshop presented in Anglistik III at HHU, 15 March 2023. Now these are historical artifacts!
 
 ### VocalTractLab
 
